@@ -1,0 +1,22 @@
+<html>
+<head>
+    {% block title %} My Django App {% endblock %}
+</head>
+<body>
+    <header>
+        <h1>My Django App</h1>
+    </header>
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+    <ul>
+        <li>
+            <a href = "{% url 'home' %}">inicio</a>
+        </li>
+        <li>
+            <a href = "{% url 'Usuarios' %}">registrarte</a>
+        </li>
+    </ul>
+</body>
+</html>
