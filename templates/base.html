@@ -9,14 +9,28 @@
     <main>
         {% block content %}
         {% endblock %}
-    </main>
-    <ul>
-        <li>
-            <a href = "{% url 'home' %}">inicio</a>
-        </li>
-        <li>
-            <a href = "{% url 'Usuarios' %}">registrarte</a>
-        </li>
-    </ul>
+    </main> 
+    <nav>
+        <ul>
+            <li>
+                <a href = "{% url 'home' %}">inicio</a>
+            </li>
+            {% if user.is_authenticated %}
+                <li>
+                    <form method = "post" action = "{% url 'logout' %}">
+                        {% csrf_token %}
+                        <button type = "submit"> cerrar sesion </button>
+                    </form>
+                </li>
+            {% else %}
+                <li>
+                    <a href = "{% url 'login' %}"> iniciar sesion </a>
+                </li>
+                <li>
+                    <a href = "{% url 'registrarte' %}"> registrarte </a>
+                </li>
+            {% endif %}
+        </ul>
+    </nav>
 </body>
 </html>
