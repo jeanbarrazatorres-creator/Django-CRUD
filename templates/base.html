@@ -15,6 +15,9 @@
             <li>
                 <a href = "{% url 'home' %}">inicio</a>
             </li>
+            <li>
+                <a href = "{% url 'catalogo' %}">productos</a>
+            </li>
             {% if user.is_authenticated %}
                 <li>
                     <form method = "post" action = "{% url 'logout' %}">

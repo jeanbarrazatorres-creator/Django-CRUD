@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %} Inventario {% endblock %}
+
+{% block content %}
+    <section class = "catalogo">
+        <header class = "catalogo-header">
+            <h1> Productos </h1>
+            <p1> Todos nuestros prodectos</p1>
+        </header>
+        <div class = "catalogo-grid">
+            {% for productos in producto %}
+            <article class = "catalogo-card">
+                <div class = "catalogo-content">
+                    <h2> {{ productos.name }} </h2>
+                    <p class = "catalogo-price">
+                        ${{ productos.price }}
+                    </p>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+    </section>
+{% endblock %}
