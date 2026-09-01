@@ -18,6 +18,14 @@
             <li>
                 <a href = "{% url 'catalogo' %}">productos</a>
             </li>
+            <li>
+                <a href = "{% url 'inventario' %}">inventario</a>
+            </li>
+            <li>
+                {% if user.is_staff %}
+                <a href = "{% url 'admin' %}"> admin </a>
+                {% endif %}
+            </li>
             {% if user.is_authenticated %}
                 <li>
                     <form method = "post" action = "{% url 'logout' %}">

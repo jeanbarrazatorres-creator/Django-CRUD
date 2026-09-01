@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %} borrar del inventario {% endblock %}
+
+{% block content %}
+    <h1> Borrar del inventario </h1>
+    <form method = "post">
+        {% csrf_token%}
+        {{form.as_p}}
+        <button type = "submit"> Borrar</button>
+        <a href = "{% url 'update' %}">Cancelar</a>
+    </form>
+{% endblock %}
+

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administrador</title>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li>
+                <a href = "{% url 'inventario' %}">inventario</a>
+            </li>
+            <li> <a href = "{% url 'update' %}">editar</a> </li>
+            <li> <a href = "{% url 'home' %}">home</a> </li>
+            <li> <a href = "{% url 'staff' %}">staff</a></li>
+        </ul>
+    </nav>
+</body>
+</html>

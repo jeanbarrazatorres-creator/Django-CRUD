@@ -9,6 +9,11 @@ class UsuarioForm(UserCreationForm):
         model = Usuarios
         fields = ["username", "last_name", "email"]
 
+class UsuarioStaff(UserCreationForm):
+    class Meta:
+        model = Usuarios
+        fields = ["username", "last_name", 'email']
+
 
 class LoginForm(AuthenticationForm):
     username = forms.CharField(
